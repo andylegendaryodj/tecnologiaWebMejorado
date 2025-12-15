@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- Documento HTML5 -->
+<html lang="es">
+<!-- Idioma principal del sitio -->
+
+<head>
+    <!-- Codificación UTF-8 -->
+    <meta charset="UTF-8">
+
+    <!-- Configuración responsive para distintos dispositivos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Formulario de Contacto</title>
+
+    <!-- Tipografía Poppins desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Librería de íconos Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- Se inicia el body con el tema claro -->
+<body class="light-theme">
+
+<!-- Encabezado del sitio -->
+<header class="main-header">
+    <div class="container header-content">
+
+        <!-- Marca del sitio -->
+        <div class="brand">
+            <i class="fa-solid fa-laptop-code brand-icon"></i>
+            <div class="brand-text">
+                <span class="brand-title">Lenguajes de Desarrollo Web</span>
+            </div>
+        </div>
+
+        <!-- Menú de navegación principal -->
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul class="nav-menu">
+                <li><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i><span>Inicio</span></a></li>
+                <li><a class="nav-link" href="html.html"><i class="fa-solid fa-file-code"></i><span>HTML</span></a></li>
+                <li><a class="nav-link" href="css.html"><i class="fa-solid fa-palette"></i><span>CSS</span></a></li>
+                <li><a class="nav-link" href="javascript.html"><i class="fa-brands fa-js"></i><span>JavaScript</span></a></li>
+                <li><a class="nav-link" href="comparativa.html"><i class="fa-solid fa-table-columns"></i><span>Comparativa</span></a></li>
+                <li><a class="nav-link nav-link--active" href="contacto.html"><i class="fa-solid fa-envelope"></i><span>Contacto</span></a></li>
+            </ul>
+        </nav>
+
+        <!-- Botón para cambiar entre tema claro y oscuro -->
+        <button class="boton-tema" aria-label="Cambiar a tema oscuro">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </div>
+</header>
+
+<!-- Contenido principal -->
+<main class="main-content">
+
+    <!-- Sección que contiene el formulario -->
+    <section class="content-card">
+
+        <!-- Título del formulario -->
+        <header class="section-header">
+            <h1>Contacto</h1>
+            <p class="section-subtitle">
+                Deseas más información, completa el siguiente formulario.
+            </p>
+        </header>
+
+        <!-- Formulario de contacto -->
+        <!-- action="#" indica que no se envía a un servidor (ejemplo académico) -->
+        <form class="contact-form" action="#" method="post">
+
+            <!-- Campo: Nombre -->
+            <div class="form-group">
+                <label for="nombre">
+                    Nombre <span class="required">*</span>
+                </label>
+                <input id="nombre" name="nombre" type="text" required>
+            </div>
+
+            <!-- Campo: Correo electrónico -->
+            <div class="form-group">
+                <label for="correo">
+                    Correo electrónico <span class="required">*</span>
+                </label>
+                <input id="correo" name="correo" type="email" required>
+            </div>
+
+            <!-- Campo: Mensaje -->
+            <div class="form-group">
+                <label for="mensaje">
+                    Mensaje <span class="required">*</span>
+                </label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            </div>
+
+            <!-- Botón para enviar el formulario -->
+            <button type="submit" class="btn-primary">
+                <i class="fa-solid fa-paper-plane"></i>
+                Enviar mensaje
+            </button>
+        </form>
+
+    </section>
+</main>
+
+<!-- Pie de página -->
+<footer class="main-footer">
+    <div class="container footer-content">
+        <p>© 2025 Tecnologías Web</p>
+
+        <!-- Íconos de redes sociales -->
+        <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- Script que controla el cambio de tema claro/oscuro -->
+<script src="js/tema.js" defer></script>
+</body>
+</html>

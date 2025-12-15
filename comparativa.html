@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<!-- Documento HTML5 -->
+<html lang="es">
+<!-- Idioma principal del sitio -->
+
+<head>
+    <!-- Codificación UTF-8 -->
+    <meta charset="UTF-8">
+
+    <!-- Configuración responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título de la pestaña -->
+    <title>Comparativa de Lenguajes Web</title>
+
+    <!-- Tipografía Poppins desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Librería de íconos Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- Tema claro activo -->
+<body class="light-theme">
+
+<!-- Encabezado del sitio -->
+<header class="main-header">
+    <div class="container header-content">
+
+        <!-- Marca del sitio -->
+        <div class="brand">
+            <i class="fa-solid fa-laptop-code brand-icon"></i>
+            <div class="brand-text">
+                <span class="brand-title">Lenguajes de Desarrollo Web</span>
+            </div>
+        </div>
+
+        <!-- Navegación principal -->
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul class="nav-menu">
+                <!-- Enlace a Inicio -->
+                <li><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i><span>Inicio</span></a></li>
+
+                <!-- Enlace a HTML -->
+                <li><a class="nav-link" href="html.html"><i class="fa-solid fa-file-code"></i><span>HTML</span></a></li>
+
+                <!-- Enlace a CSS -->
+                <li><a class="nav-link" href="css.html"><i class="fa-solid fa-palette"></i><span>CSS</span></a></li>
+
+                <!-- Enlace a JavaScript -->
+                <li><a class="nav-link" href="javascript.html"><i class="fa-brands fa-js"></i><span>JavaScript</span></a></li>
+
+                <!-- Enlace activo: Comparativa -->
+                <li><a class="nav-link nav-link--active" href="comparativa.html"><i class="fa-solid fa-table-columns"></i><span>Comparativa</span></a></li>
+
+                <!-- Enlace a Contacto -->
+                <li><a class="nav-link" href="contacto.html"><i class="fa-solid fa-envelope"></i><span>Contacto</span></a></li>
+            </ul>
+        </nav>
+
+        <!-- Botón para cambiar entre tema claro/oscuro -->
+        <button class="boton-tema" aria-label="Cambiar a tema oscuro">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </div>
+</header>
+
+<!-- Contenido principal -->
+<main class="main-content">
+    <article class="content-card">
+
+        <!-- Título y subtítulo del contenido -->
+        <header class="section-header">
+            <h1>Comparativa entre HTML, CSS y JavaScript</h1>
+            <p class="section-subtitle">Tres lenguajes con roles diferentes pero complementarios.</p>
+        </header>
+
+        <!-- Introducción de la sección -->
+        <p>
+            En la siguiente tabla se comparan los tres lenguajes esenciales del desarrollo web:
+            su rol principal, ventajas y aplicaciones típicas.
+        </p>
+
+        <!-- Contenedor para permitir scroll horizontal en pantallas pequeñas -->
+        <div class="table-wrapper">
+
+            <!-- Tabla comparativa -->
+            <table class="comparison-table">
+
+                <!-- Encabezado de tabla -->
+                <thead>
+                    <tr>
+                        <th>Tecnología</th>
+                        <th>Rol principal</th>
+                        <th>Ventajas</th>
+                        <th>Aplicaciones esenciales</th>
+                    </tr>
+                </thead>
+
+                <!-- Cuerpo de tabla con filas por tecnología -->
+                <tbody>
+                    <!-- Fila HTML -->
+                    <tr>
+                        <td>HTML (HyperText Markup Language)</td>
+                        <td>Estructura (el esqueleto)</td>
+                        <td>
+                            • Es la base de toda página web.<br>
+                            • Permite organizar el contenido de forma lógica para navegadores y SEO.
+                        </td>
+                        <td>
+                            Definir títulos, párrafos, imágenes, formularios, tablas,
+                            enlaces y la disposición básica del contenido.
+                        </td>
+                    </tr>
+
+                    <!-- Fila CSS -->
+                    <tr>
+                        <td>CSS (Cascading Style Sheets)</td>
+                        <td>Presentación (la apariencia)</td>
+                        <td>
+                            • Separa estructura y diseño.<br>
+                            • Facilita la creación de diseños responsivos para móviles y escritorios.
+                        </td>
+                        <td>
+                            Aplicar colores, fuentes, márgenes, diseño con Flexbox o Grid,
+                            animaciones básicas y efectos visuales.
+                        </td>
+                    </tr>
+
+                    <!-- Fila JavaScript -->
+                    <tr>
+                        <td>JavaScript (JS)</td>
+                        <td>Comportamiento (la lógica)</td>
+                        <td>
+                            • Permite crear experiencias interactivas.<br>
+                            • Compatible con frameworks modernos (React, Vue, Angular, etc.).
+                        </td>
+                        <td>
+                            Validar formularios, trabajar con APIs, actualizar contenido dinámicamente,
+                            crear aplicaciones web completas (SPA) y controlar el flujo de la aplicación.
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+        <!-- Imagen con descripción semántica -->
+        <figure class="image-wrapper">
+            <img src="imagenes/tecnologias.jpg" alt="Ilustración de HTML, CSS y JavaScript">
+            <figcaption>
+                HTML, CSS y JavaScript trabajan juntos para construir experiencias web completas.
+            </figcaption>
+        </figure>
+
+    </article>
+</main>
+
+<!-- Pie de página -->
+<footer class="main-footer">
+    <div class="container footer-content">
+        <p>© 2025 Tecnologías Web</p>
+
+        <!-- Íconos de redes sociales -->
+        <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- Script que alterna entre tema claro y oscuro -->
+<script src="js/tema.js" defer></script>
+</body>
+</html>

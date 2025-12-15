@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!-- Indica que el documento utiliza el estándar HTML5 -->
+<html lang="es">
+<!-- Define el idioma principal del contenido -->
+
+<head>
+    <!-- Configuración de caracteres UTF-8 para soportar tildes y caracteres especiales -->
+    <meta charset="UTF-8">
+
+    <!-- Permite que el sitio sea responsive y se adapte a distintos tamaños de pantalla -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que se muestra en la pestaña del navegador -->
+    <title>CSS - Estilo y Diseño de Páginas Web</title>
+
+    <!-- Google Fonts: tipografía Poppins con diferentes pesos -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome: librería de íconos utilizada en menú y redes sociales -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Hoja de estilos externa principal -->
+    <!-- Cumple la regla de no usar estilos en línea -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- Se inicia el body con el tema claro activo -->
+<body class="light-theme">
+
+<header class="main-header">
+    <!-- Contenedor para centrar el contenido y definir ancho máximo -->
+    <div class="container header-content">
+
+        <!-- Marca del sitio -->
+        <div class="brand">
+            <!-- Ícono representativo del desarrollo web -->
+            <i class="fa-solid fa-laptop-code brand-icon"></i>
+
+            <!-- Texto del logo -->
+            <div class="brand-text">
+                <span class="brand-title">Lenguajes de Desarrollo Web</span>
+            </div>
+        </div>
+
+        <!-- aria-label mejora la accesibilidad -->
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul class="nav-menu">
+
+                <!-- Enlace a Inicio -->
+                <li>
+                    <a class="nav-link" href="index.html">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Inicio</span>
+                    </a>
+                </li>
+
+                <!-- Enlace a HTML -->
+                <li>
+                    <a class="nav-link" href="html.html">
+                        <i class="fa-solid fa-file-code"></i>
+                        <span>HTML</span>
+                    </a>
+                </li>
+
+                <!-- Enlace activo a CSS -->
+                <li>
+                    <a class="nav-link nav-link--active" href="css.html">
+                        <i class="fa-solid fa-palette"></i>
+                        <span>CSS</span>
+                    </a>
+                </li>
+
+                <!-- Enlace a JavaScript -->
+                <li>
+                    <a class="nav-link" href="javascript.html">
+                        <i class="fa-brands fa-js"></i>
+                        <span>JavaScript</span>
+                    </a>
+                </li>
+
+                <!-- Enlace a la página comparativa -->
+                <li>
+                    <a class="nav-link" href="comparativa.html">
+                        <i class="fa-solid fa-table-columns"></i>
+                        <span>Comparativa</span>
+                    </a>
+                </li>
+
+                <!-- Enlace a la página de contacto -->
+                <li>
+                    <a class="nav-link" href="contacto.html">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contacto</span>
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+        <!-- Botón que se conecta con JavaScript para alternar tema claro/oscuro -->
+        <button class="boton-tema" aria-label="Cambiar a tema oscuro">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </div>
+</header>
+
+<main class="main-content">
+
+    <!-- Article representa una unidad completa de contenido -->
+    <article class="content-card">
+
+        <!-- Encabezado interno del contenido -->
+        <header class="section-header">
+            <h1>CSS - Estilo y Diseño de Páginas Web</h1>
+            <p class="section-subtitle">
+                El lenguaje que define la apariencia visual de tu sitio.
+            </p>
+        </header>
+
+        <!-- Sección: definición de CSS -->
+        <section class="section-block">
+            <h2>¿Qué es CSS?</h2>
+            <p>
+                CSS (Cascading Style Sheets) es un lenguaje de hojas de estilo que se utiliza para
+                describir cómo se presenta visualmente un documento HTML.
+                Permite controlar colores, tipografías, tamaños, márgenes y la disposición de los elementos.
+            </p>
+        </section>
+
+        <!-- Sección: propósito y ventajas -->
+        <section class="section-block">
+            <h2>Propósito y función principal</h2>
+            <p>Algunas de las ventajas de usar CSS son:</p>
+            <ul class="feature-list">
+                <li><strong>Estilo consistente:</strong> un mismo diseño para varias páginas.</li>
+                <li><strong>Mantenimiento sencillo:</strong> los cambios se hacen desde un solo archivo.</li>
+                <li><strong>Mejor accesibilidad:</strong> el HTML se mantiene limpio y semántico.</li>
+                <li><strong>Diseño adaptable:</strong> permite crear sitios responsive con media queries.</li>
+            </ul>
+        </section>
+
+        <!-- Sección: funcionamiento de CSS -->
+        <section class="section-block">
+            <h3>¿Cómo funciona CSS?</h3>
+            <p>
+                CSS funciona mediante reglas que siguen la estructura:
+                <code>selector { propiedad: valor; }</code>
+            </p>
+            <p>Ejemplo:</p>
+            <p><code>h1 { color: blue; font-size: 2rem; }</code></p>
+            <p>
+                Esta regla indica que todos los encabezados <code>&lt;h1&gt;</code> tendrán un color azul
+                y un tamaño específico.
+            </p>
+        </section>
+
+        <!-- Sección: cascada de estilos -->
+        <section class="section-block">
+            <h3>La “cascada”</h3>
+            <p>
+                El término "cascading" se refiere a cómo el navegador decide qué estilos aplicar cuando
+                varias reglas afectan al mismo elemento.
+            </p>
+            <ul class="feature-list">
+                <li>Especificidad del selector.</li>
+                <li>Orden de aparición de las reglas.</li>
+                <li>Uso de <code>!important</code> como último recurso.</li>
+            </ul>
+        </section>
+
+        <!-- Imagen informativa con estructura semántica -->
+        <figure class="image-wrapper">
+            <img src="imagenes/css.png" alt="Logo de CSS">
+            <figcaption>
+                CSS permite separar el contenido (HTML) de la presentación visual.
+            </figcaption>
+        </figure>
+
+    </article>
+</main>
+
+<footer class="main-footer">
+    <div class="container footer-content">
+
+        <!-- Texto de derechos -->
+        <p>© 2025 Tecnologías Web</p>
+
+        <!-- Íconos de redes sociales -->
+        <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+
+    </div>
+</footer>
+
+<!-- defer asegura que el script se ejecute después de cargar el HTML -->
+<script src="js/tema.js" defer></script>
+
+</body>
+</html>
+

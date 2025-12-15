@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<!-- Indica que el documento usa HTML5 -->
+<html lang="es">
+<!-- Establece el idioma principal del sitio en español -->
+
+<head>
+    <!-- Define la codificación de caracteres en UTF-8 (tildes y ñ correctas) -->
+    <meta charset="UTF-8">
+
+    <!-- Permite que el diseño se adapte al tamaño de pantalla (responsive) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título de la pestaña del navegador -->
+    <title>HTML - Lenguaje de Marcado</title>
+
+    <!-- Google Fonts: se importa la tipografía Poppins con varios pesos -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome: librería de íconos para usar íconos en el menú y redes sociales -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Hoja de estilos externa (requisito: NO usar estilos en línea) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- El body inicia con el tema claro activado (clase que luego cambia con JavaScript) -->
+<body class="light-theme">
+
+<header class="main-header">
+    <!-- Contenedor general para centrar y dar ancho máximo -->
+    <div class="container header-content">
+
+        <!-- Marca/Logo del sitio -->
+        <div class="brand">
+            <!-- Ícono de Font Awesome para representar desarrollo web -->
+            <i class="fa-solid fa-laptop-code brand-icon"></i>
+
+            <!-- Texto del logo/marca -->
+            <div class="brand-text">
+                <span class="brand-title">Lenguajes de Desarrollo Web</span>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <!-- Lista del menú -->
+            <ul class="nav-menu">
+                <!-- Enlace a la página de inicio -->
+                <li>
+                    <a class="nav-link" href="index.html">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Inicio</span>
+                    </a>
+                </li>
+
+                <!-- Enlace a HTML (página actual) con clase active para resaltarlo -->
+                <li>
+                    <a class="nav-link nav-link--active" href="html.html">
+                        <i class="fa-solid fa-file-code"></i>
+                        <span>HTML</span>
+                    </a>
+                </li>
+
+                <!-- Enlace a la página CSS -->
+                <li>
+                    <a class="nav-link" href="css.html">
+                        <i class="fa-solid fa-palette"></i>
+                        <span>CSS</span>
+                    </a>
+                </li>
+
+                <!-- Enlace a la página JavaScript -->
+                <li>
+                    <a class="nav-link" href="javascript.html">
+                        <i class="fa-brands fa-js"></i>
+                        <span>JavaScript</span>
+                    </a>
+                </li>
+
+                <!-- Enlace a la página comparativa -->
+                <li>
+                    <a class="nav-link" href="comparativa.html">
+                        <i class="fa-solid fa-table-columns"></i>
+                        <span>Comparativa</span>
+                    </a>
+                </li>
+
+                <!-- Enlace a la página de contacto -->
+                <li>
+                    <a class="nav-link" href="contacto.html">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contacto</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Botón que activará el tema oscuro/claro mediante JavaScript -->
+        <!-- aria-label: mejora accesibilidad (lectores de pantalla) -->
+        <button class="boton-tema" aria-label="Cambiar a tema oscuro">
+            <!-- Ícono de luna (representa el modo oscuro) -->
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </div>
+</header>
+
+<main class="main-content">
+
+    <!-- Article: representa una unidad de contenido completa (página HTML informativa) -->
+    <article class="content-card">
+
+        <!-- Header interno del contenido -->
+        <header class="section-header">
+            <h1>HTML - Lenguaje de Marcado</h1>
+            <p class="section-subtitle">El esqueleto fundamental de toda página web.</p>
+        </header>
+
+        <!-- Sección 1: definición de HTML -->
+        <section class="section-block">
+            <h2>¿Qué es HTML?</h2>
+            <p>
+                HTML (HyperText Markup Language) es el lenguaje de marcado estándar
+                utilizado para estructurar y organizar el contenido en la web.
+            </p>
+        </section>
+
+        <!-- Sección 2: propósito principal -->
+        <section class="section-block">
+            <h2>Propósito principal</h2>
+            <ul class="feature-list">
+                <li><strong>Organizar contenido:</strong> Títulos, párrafos, listas, enlaces e imágenes.</li>
+                <li><strong>Definir estructura:</strong> Secciones como header, nav, main y footer.</li>
+            </ul>
+        </section>
+
+        <!-- Sección 3: componentes clave -->
+        <section class="section-block">
+            <h3>Componentes clave</h3>
+            <ul class="feature-list">
+                <li><strong>Etiquetas:</strong> Como &lt;h1&gt;, &lt;p&gt;, &lt;img&gt;.</li>
+                <li><strong>Elementos:</strong> Etiqueta de apertura, contenido y etiqueta de cierre.</li>
+                <li><strong>Atributos:</strong> Información extra como src, alt, id, class.</li>
+            </ul>
+        </section>
+
+        <!-- Sección 4: funcionamiento -->
+        <section class="section-block">
+            <h3>¿Cómo funciona?</h3>
+            <p>El navegador interpreta el HTML y construye el DOM (Modelo de Objetos del Documento).</p>
+        </section>
+
+        <!-- Imagen informativa (figure + figcaption es semántico) -->
+        <figure class="image-wrapper">
+            <img src="imagenes/html.jpg" alt="Representación HTML">
+            <figcaption>HTML define el esqueleto y la estructura del contenido.</figcaption>
+        </figure>
+
+    </article>
+</main>
+
+<footer class="main-footer">
+    <div class="container footer-content">
+
+        <!-- Texto de derechos -->
+        <p>© 2025 Tecnologías Web</p>
+
+        <!-- Redes sociales con íconos Font Awesome -->
+        <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- defer: carga el script sin bloquear el HTML y lo ejecuta al final -->
+<script src="js/tema.js" defer></script>
+
+</body>
+</html>
+

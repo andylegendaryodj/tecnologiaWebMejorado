@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento: indica que se usa HTML5 -->
+<html lang="es">
+<head>
+    <!-- Codificación de caracteres para soportar tildes y caracteres especiales -->
+    <meta charset="UTF-8">
+    <!-- Vista adaptable a dispositivos móviles (responsive) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título que aparece en la pestaña del navegador -->
+    <title>Introducción a los Lenguajes de Desarrollo Web</title>
+
+    <!-- Carga de la fuente "Poppins" desde Google Fonts para todo el sitio -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Carga de la librería de iconos Font Awesome (para iconos del menú, botón de tema, redes, etc.) -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Hoja de estilos principal externa (separación de contenido y presentación) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- Se inicializa el sitio en tema claro usando la clase "light-theme" -->
+<body class="light-theme">
+
+    <!-- ENCABEZADO PRINCIPAL DEL SITIO -->
+    <header class="main-header">
+        <div class="container header-content">
+
+            <!-- BLOQUE DE IDENTIDAD: LOGOTIPO + TÍTULO DEL SITIO -->
+            <div class="brand">
+                <!-- Icono de código que representa el área de tecnologías web -->
+                <i class="fa-solid fa-laptop-code brand-icon"></i>
+
+                <!-- Texto de marca: título principal del sitio -->
+                <div class="brand-text">
+                    <span class="brand-title">Lenguajes de Desarrollo Web</span>
+                </div>
+            </div>
+
+            <!-- MENÚ DE NAVEGACIÓN PRINCIPAL DEL SITIO -->
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-menu">
+                    <!-- Enlace activo: página actual (Inicio) -->
+                    <li>
+                        <a class="nav-link nav-link--active" href="index.html">
+                            <i class="fa-solid fa-house"></i>
+                            <span>Inicio</span>
+                        </a>
+                    </li>
+                    <!-- Enlace a la sección HTML -->
+                    <li>
+                        <a class="nav-link" href="html.html">
+                            <i class="fa-solid fa-file-code"></i>
+                            <span>HTML</span>
+                        </a>
+                    </li>
+                    <!-- Enlace a la sección CSS -->
+                    <li>
+                        <a class="nav-link" href="css.html">
+                            <i class="fa-solid fa-palette"></i>
+                            <span>CSS</span>
+                        </a>
+                    </li>
+                    <!-- Enlace a la sección JavaScript -->
+                    <li>
+                        <a class="nav-link" href="javascript.html">
+                            <i class="fa-brands fa-js"></i>
+                            <span>JavaScript</span>
+                        </a>
+                    </li>
+                    <!-- Enlace a la página comparativa -->
+                    <li>
+                        <a class="nav-link" href="comparativa.html">
+                            <i class="fa-solid fa-table-columns"></i>
+                            <span>Comparativa</span>
+                        </a>
+                    </li>
+                    <!-- Enlace al formulario de contacto -->
+                    <li>
+                        <a class="nav-link" href="contacto.html">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Contacto</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- BOTÓN PARA CAMBIAR ENTRE TEMA CLARO Y OSCURO (CONTROLADO CON JS) -->
+            <button class="boton-tema" aria-label="Cambiar a tema oscuro">
+                <!-- Icono por defecto: luna (modo oscuro disponible) -->
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL DE LA PÁGINA DE INICIO -->
+    <main class="main-content">
+        <!-- Tarjeta principal que contiene la información introductoria -->
+        <section class="content-card">
+
+            <!-- Encabezado de la sección principal -->
+            <header class="section-header">
+                <h1>Bienvenidos al Mundo del Desarrollo Web</h1>
+                <p class="section-subtitle">
+                    Aprende sobre HTML, CSS y JavaScript de forma clara y sencilla.
+                </p>
+            </header>
+
+            <!-- Párrafo introductorio sobre los tres lenguajes -->
+            <p>Los tres lenguajes esenciales del desarrollo web moderno son:</p>
+
+            <!-- Lista de características: breve resumen de cada lenguaje -->
+            <ul class="feature-list">
+                <li><strong>HTML</strong>: Define la estructura de una página.</li>
+                <li><strong>CSS</strong>: Controla la apariencia visual del sitio.</li>
+                <li><strong>JavaScript</strong>: Añade lógica e interactividad.</li>
+            </ul>
+
+            <!-- Sección con índice de navegación interna al resto de páginas del sitio -->
+            <section class="section-block">
+                <h2>Índice del sitio</h2>
+                <ul class="index-list">
+                    <li><a href="html.html">¿Qué es HTML?</a></li>
+                    <li><a href="css.html">¿Qué es CSS?</a></li>
+                    <li><a href="javascript.html">¿Qué es JavaScript?</a></li>
+                    <li><a href="comparativa.html">Comparativa entre lenguajes</a></li>
+                    <li><a href="contacto.html">Formulario de contacto</a></li>
+                </ul>
+            </section>
+
+            <!-- Imagen ilustrativa de la tríada HTML, CSS y JavaScript -->
+            <figure class="image-wrapper">
+                <!-- Imagen que representa los tres lenguajes base del desarrollo web -->
+                <img src="imagenes/triada.jpg" alt="Representación de HTML, CSS y JavaScript">
+                <figcaption>La tríada fundamental de la construcción de la web.</figcaption>
+            </figure>
+
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA DEL SITIO -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <!-- Información de derechos de autor -->
+            <p>© 2025 Tecnologías Web</p>
+            <!-- Iconos de redes sociales (enlaces simulados) -->
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT PARA GESTIONAR EL TEMA CLARO/OSCURO DEL SITIO -->
+    <script src="js/tema.js" defer></script>
+
+</body>
+</html>
